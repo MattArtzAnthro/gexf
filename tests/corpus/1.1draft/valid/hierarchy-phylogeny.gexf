@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 1.1 changelog: hierarchy (pid) and phylogeny (parents) modules. -->
+<gexf xmlns="http://www.gexf.net/1.1draft" xmlns:viz="http://www.gexf.net/1.1draft/viz" version="1.1">
+  <graph>
+    <nodes>
+      <node id="a" label="A"/>
+      <node id="b" label="B" pid="a"/>
+      <node id="c" label="C">
+        <parents>
+          <parent for="a"/>
+        </parents>
+      </node>
+    </nodes>
+    <edges/>
+  </graph>
+</gexf>

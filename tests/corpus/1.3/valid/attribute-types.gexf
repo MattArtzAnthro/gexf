@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 1.3 changelog: new attribute types and list types. -->
+<gexf xmlns="http://gexf.net/1.3" xmlns:viz="http://gexf.net/1.3/viz" version="1.3">
+  <graph>
+    <attributes class="node">
+      <attribute id="0" title="t0" type="bigdecimal"/>
+      <attribute id="1" title="t1" type="biginteger"/>
+      <attribute id="2" title="t2" type="char"/>
+      <attribute id="3" title="t3" type="short"/>
+      <attribute id="4" title="t4" type="byte"/>
+      <attribute id="5" title="t5" type="liststring"/>
+      <attribute id="6" title="t6" type="listboolean"/>
+      <attribute id="7" title="t7" type="listinteger"/>
+      <attribute id="8" title="t8" type="listlong"/>
+      <attribute id="9" title="t9" type="listfloat"/>
+      <attribute id="10" title="t10" type="listdouble"/>
+      <attribute id="11" title="t11" type="listbyte"/>
+      <attribute id="12" title="t12" type="listshort"/>
+      <attribute id="13" title="t13" type="listbigdecimal"/>
+      <attribute id="14" title="t14" type="listbiginteger"/>
+      <attribute id="15" title="t15" type="listchar"/>
+      <attribute id="16" title="t16" type="anyURI"/>
+    </attributes>
+    <nodes>
+      <node id="a">
+        <attvalues>
+          <attvalue for="0" value="1.5"/>
+          <attvalue for="7" value="[1, 2, 3]"/>
+        </attvalues>
+      </node>
+    </nodes>
+    <edges/>
+  </graph>
+</gexf>

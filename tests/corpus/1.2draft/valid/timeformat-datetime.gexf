@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 1.2 changelog: timeformat dateTime. -->
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http://www.gexf.net/1.2draft/viz" version="1.2">
+  <graph mode="dynamic" timeformat="dateTime">
+    <nodes>
+      <node id="a" start="2026-01-01T00:00:00" end="2026-01-02T00:00:00"/>
+    </nodes>
+    <edges/>
+  </graph>
+</gexf>

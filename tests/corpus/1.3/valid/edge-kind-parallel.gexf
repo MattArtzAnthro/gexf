@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 1.3 changelog: kind on edge supports parallel edges. -->
+<gexf xmlns="http://gexf.net/1.3" xmlns:viz="http://gexf.net/1.3/viz" version="1.3">
+  <graph defaultedgetype="directed">
+    <nodes>
+      <node id="a" label="A"/>
+      <node id="b" label="B"/>
+    </nodes>
+    <edges>
+      <edge id="e1" source="a" target="b" kind="friend"/>
+      <edge id="e2" source="a" target="b" kind="neighbor"/>
+    </edges>
+  </graph>
+</gexf>

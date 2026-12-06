@@ -1,0 +1,49 @@
+# Verdicts expected to differ from the default (valid and primer files accepted, invalid rejected).
+# One line per form and case: FORM CASE  # reason. FORM is rnc, rng or xsd.
+# Each listed case differs from an accepted twin by one edit, so the issue is the only cause.
+# scripts/check.sh fails when a listed verdict stops occurring, so fixing an issue means deleting its lines.
+
+# 1. xsi:schemaLocation. The primers recommend it and Gephi writes it on every export, but the RELAX NG
+#    sources do not declare it, so jing rejects it. XML Schema validators allow it on any element.
+rnc tests/corpus/1.1draft/valid/schemalocation.gexf  # schemaLocation
+rng tests/corpus/1.1draft/valid/schemalocation.gexf  # schemaLocation
+rnc tests/corpus/1.2draft/valid/schemalocation.gexf  # schemaLocation
+rng tests/corpus/1.2draft/valid/schemalocation.gexf  # schemaLocation
+rnc tests/corpus/1.3/valid/schemalocation.gexf  # schemaLocation
+rng tests/corpus/1.3/valid/schemalocation.gexf  # schemaLocation
+
+# 2. The 1.3 changelog and primer allow idtype="long" on graph, and Gephi writes it; idtype-type in
+#    1.3/gexf.rnc lists only integer and string.
+rnc tests/corpus/1.3/valid/idtype-long.gexf  # idtype long
+rng tests/corpus/1.3/valid/idtype-long.gexf  # idtype long
+xsd tests/corpus/1.3/valid/idtype-long.gexf  # idtype long
+
+# 3. trang drops the viz namespace when it converts `include "viz.rnc" inherit = viz` to XML Schema:
+#    viz.xsd has no targetNamespace, and color, position, size, shape and thickness are declared in
+#    the GEXF namespace. The XSD rejects every viz:* element.
+xsd tests/corpus/1.1draft/valid/viz.gexf  # xsd viz namespace
+xsd tests/corpus/1.2draft/valid/viz-dynamic.gexf  # xsd viz namespace
+xsd tests/corpus/1.2draft/valid/viz-rgba.gexf  # xsd viz namespace
+xsd tests/corpus/1.3/valid/viz-hex-no-z.gexf  # xsd viz namespace
+xsd tests/corpus/1.3/valid/viz-rgb-edge.gexf  # xsd viz namespace
+xsd tests/corpus/1.3/valid/viz-rgb-node.gexf  # xsd viz namespace
+
+# 4. XML Schema cannot express a choice between attributes, so the XSD accepts start and timestamp
+#    on the same node, which the RELAX NG forms reject.
+xsd tests/corpus/1.3/invalid/node-start-and-timestamp.gexf  # xsd attribute choice
+
+# 5. The 1.3 primer (Color Hex Attribute) writes the alpha channel as alpha; the schema calls it a.
+rnc tests/corpus/1.3/valid/viz-hex-alpha-primer.gexf  # primer alpha
+rng tests/corpus/1.3/valid/viz-hex-alpha-primer.gexf  # primer alpha
+
+# 6. The 1.1draft primer and its example use the namespace http://www.gephi.org/gexf/1.1draft; the
+#    1.1draft schema uses http://www.gexf.net/1.1draft.
+rnc tests/corpus/1.1draft/valid/primer-namespace.gexf  # 1.1draft namespace
+rng tests/corpus/1.1draft/valid/primer-namespace.gexf  # 1.1draft namespace
+xsd tests/corpus/1.1draft/valid/primer-namespace.gexf  # 1.1draft namespace
+
+# 7. The 1.1draft primer's dynamic example uses datefrom and dateto; the 1.1draft schema uses start
+#    and end.
+rnc tests/corpus/1.1draft/valid/primer-datefrom.gexf  # 1.1draft datefrom
+rng tests/corpus/1.1draft/valid/primer-datefrom.gexf  # 1.1draft datefrom
+xsd tests/corpus/1.1draft/valid/primer-datefrom.gexf  # 1.1draft datefrom

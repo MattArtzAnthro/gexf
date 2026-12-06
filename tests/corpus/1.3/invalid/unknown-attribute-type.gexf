@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- twin: attribute-default-options.gexf. An attribute type outside the list. -->
+<gexf xmlns="http://gexf.net/1.3" xmlns:viz="http://gexf.net/1.3/viz" version="1.3">
+  <graph>
+    <attributes class="node">
+      <attribute id="0" title="kind" type="date">
+        <default>x</default>
+        <options>x|y</options>
+      </attribute>
+    </attributes>
+    <nodes>
+      <node id="a" label="A"/>
+      <node id="b" label="B"/>
+    </nodes>
+    <edges/>
+  </graph>
+</gexf>

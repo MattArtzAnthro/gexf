@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- twin: dynamic.gexf. The time attributes the 1.1draft primer uses: datefrom and dateto. -->
+<gexf xmlns="http://www.gexf.net/1.1draft" xmlns:viz="http://www.gexf.net/1.1draft/viz" version="1.1">
+  <graph mode="dynamic" timetype="date">
+    <nodes>
+      <node id="a" label="A" datefrom="2009-01-01" dateto="2009-12-31"/>
+    </nodes>
+    <edges/>
+  </graph>
+</gexf>

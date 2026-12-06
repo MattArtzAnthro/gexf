@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 1.2 changelog: RGBA colors with the alpha channel a. -->
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http://www.gexf.net/1.2draft/viz" version="1.2">
+  <graph>
+    <nodes>
+      <node id="a">
+        <viz:color r="1" g="2" b="3" a="0.5"/>
+        <viz:position x="0" y="0" z="0"/>
+      </node>
+    </nodes>
+    <edges/>
+  </graph>
+</gexf>

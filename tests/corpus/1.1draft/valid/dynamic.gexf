@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Dynamic node with start and end dates. -->
+<gexf xmlns="http://www.gexf.net/1.1draft" xmlns:viz="http://www.gexf.net/1.1draft/viz" version="1.1">
+  <graph mode="dynamic" timetype="date">
+    <nodes>
+      <node id="a" label="A" start="2009-01-01" end="2009-12-31"/>
+    </nodes>
+    <edges/>
+  </graph>
+</gexf>

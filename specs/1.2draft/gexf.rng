@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<grammar ns="http://www.gexf.net/1.2draft" xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0" xmlns:rng="http://relaxng.org/ns/structure/1.0" xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://relaxng.org/ns/structure/1.0" datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes">
+<grammar ns="http://www.gexf.net/1.2draft" xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0" xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns:rng="http://relaxng.org/ns/structure/1.0" xmlns="http://relaxng.org/ns/structure/1.0" datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes">
   <include href="data.rng">
     <a:documentation>Libraries</a:documentation>
   </include>
   <include href="dynamics.rng"/>
   <include href="hierarchy.rng"/>
   <include href="phylogenics.rng"/>
-  <include href="viz.rng"/>
+  <include href="viz.rng" ns="http://www.gexf.net/1.2draft/viz"/>
   <start>
     <a:documentation>Grammar root</a:documentation>
     <element name="gexf">

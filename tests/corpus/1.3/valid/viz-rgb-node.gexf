@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- viz color (rgba), position, size and shape on a node. -->
+<gexf xmlns="http://gexf.net/1.3" xmlns:viz="http://gexf.net/1.3/viz" version="1.3">
+  <graph>
+    <nodes>
+      <node id="a">
+        <viz:color r="10" g="20" b="30" a="0.5"/>
+        <viz:position x="1.0" y="2.0" z="3.0"/>
+        <viz:size value="3.0"/>
+        <viz:shape value="disc"/>
+      </node>
+    </nodes>
+    <edges/>
+  </graph>
+</gexf>

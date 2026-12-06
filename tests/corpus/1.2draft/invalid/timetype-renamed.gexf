@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- twin: open-intervals-spells.gexf. 1.2 changelog: timetype was renamed timeformat. -->
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http://www.gexf.net/1.2draft/viz" version="1.2">
+  <graph mode="dynamic" timetype="double">
+    <nodes>
+      <node id="a" startopen="1.0" end="2.0"/>
+      <node id="b">
+        <spells>
+          <spell start="1.0" endopen="3.0"/>
+        </spells>
+      </node>
+    </nodes>
+    <edges/>
+  </graph>
+</gexf>

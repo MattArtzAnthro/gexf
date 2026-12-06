@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 1.2 changelog: timeformat integer. -->
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http://www.gexf.net/1.2draft/viz" version="1.2">
+  <graph mode="dynamic" timeformat="integer">
+    <nodes>
+      <node id="a" start="1" end="2"/>
+    </nodes>
+    <edges/>
+  </graph>
+</gexf>

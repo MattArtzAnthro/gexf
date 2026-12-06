@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- hierarchy (pid, nested nodes) and phylogeny (parents). -->
+<gexf xmlns="http://gexf.net/1.3" xmlns:viz="http://gexf.net/1.3/viz" version="1.3">
+  <graph>
+    <nodes>
+      <node id="g">
+        <nodes>
+          <node id="a" pid="g"/>
+        </nodes>
+      </node>
+      <node id="c">
+        <parents>
+          <parent for="g"/>
+        </parents>
+      </node>
+    </nodes>
+    <edges/>
+  </graph>
+</gexf>

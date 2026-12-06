@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<gexf xmlns="http://www.gexf.net/1.1draft"
- xmlns:viz="http://www.gexf.net/1.1draft/viz"
+<gexf xmlns="http://www.gexf.net/1.2draft"
+ xmlns:viz="http://www.gexf.net/1.2draft/viz"
  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
- xsi:schemaLocation="http://www.gexf.net/1.1draft/1.1draft 
-                     http://www.gexf.net/1.1draft/gexf.xsd" 
- version="1.1">
+ xsi:schemaLocation="http://www.gexf.net/1.2draft
+                     http://www.gexf.net/1.2draft/gexf.xsd"
+ version="1.2">
     <meta lastmodifieddate="2009-03-20">
         <creator>Gephi.org</creator>
         <description>A hello world! file</description>

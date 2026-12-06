@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- twin: dynamic-interval.gexf. 1.3 changelog: start and end on attributes are removed. -->
+<gexf xmlns="http://gexf.net/1.3" xmlns:viz="http://gexf.net/1.3/viz" version="1.3">
+  <graph mode="dynamic" timeformat="double">
+    <attributes class="node" mode="dynamic" start="1.0">
+      <attribute id="0" title="score" type="double"/>
+    </attributes>
+    <nodes>
+      <node id="a" start="1.0" end="5.0">
+        <attvalues>
+          <attvalue for="0" value="2.5" start="1.0" end="2.0"/>
+        </attvalues>
+        <spells>
+          <spell start="2.0" end="3.0"/>
+        </spells>
+      </node>
+    </nodes>
+    <edges/>
+  </graph>
+</gexf>

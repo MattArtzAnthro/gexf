@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- twin: viz-hex-no-z.gexf. 1.3 primer (Color Hex Attribute): hex combined with alpha. -->
+<gexf xmlns="http://gexf.net/1.3" xmlns:viz="http://gexf.net/1.3/viz" version="1.3">
+  <graph>
+    <nodes>
+      <node id="a">
+        <viz:color hex="#FF00FF" alpha="0.5"/>
+        <viz:position x="1.0" y="2.0"/>
+      </node>
+    </nodes>
+    <edges/>
+  </graph>
+</gexf>

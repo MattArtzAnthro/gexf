@@ -31,3 +31,12 @@ To validate a GEXF file against the specification execute the provided `validate
 Alternatively, one can validate using [xmllint](https://gnome.pages.gitlab.gnome.org/libxml2/xmllint.html) with the following command:
 
 ```xmllint --noout --schema 1.3/gexf.xsd test.gexf```
+
+---
+
+## Check
+
+After changing a schema, run `scripts/check.sh` from the repository root. It confirms that the
+`.rng` and `.xsd` files match what trang generates from the `.rnc` sources, and that all three
+forms accept the valid test files and primer examples and reject the invalid ones. See
+[tests/README.md](../tests/README.md).

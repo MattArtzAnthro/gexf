@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 1.3 changelog: timestamps and intervals attributes on node and edge. -->
+<gexf xmlns="http://gexf.net/1.3" xmlns:viz="http://gexf.net/1.3/viz" version="1.3">
+  <graph mode="dynamic">
+    <nodes>
+      <node id="a" timestamps="&lt;[1, 2, 21.0]&gt;"/>
+      <node id="b" intervals="&lt;[4.0, 14.0]; [21.0, 124.0]&gt;"/>
+    </nodes>
+    <edges>
+      <edge source="a" target="b" intervals="&lt;[4.0, 14.0]&gt;"/>
+    </edges>
+  </graph>
+</gexf>

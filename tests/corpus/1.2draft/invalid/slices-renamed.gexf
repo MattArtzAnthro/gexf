@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- twin: open-intervals-spells.gexf. 1.2 changelog: slices were renamed spells. -->
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http://www.gexf.net/1.2draft/viz" version="1.2">
+  <graph mode="dynamic" timeformat="double">
+    <nodes>
+      <node id="a" startopen="1.0" end="2.0"/>
+      <node id="b">
+        <slices>
+          <slice start="1.0" endopen="3.0"/>
+        </slices>
+      </node>
+    </nodes>
+    <edges/>
+  </graph>
+</gexf>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 1.3 changelog: timerepresentation timestamp, timestamp on node, edge, spell and attvalue. -->
+<gexf xmlns="http://gexf.net/1.3" xmlns:viz="http://gexf.net/1.3/viz" version="1.3">
+  <graph mode="dynamic" timerepresentation="timestamp" timeformat="double">
+    <attributes class="node" mode="dynamic">
+      <attribute id="0" title="score" type="double"/>
+    </attributes>
+    <nodes>
+      <node id="a" timestamp="1.0">
+        <attvalues>
+          <attvalue for="0" value="2.5" timestamp="1.0"/>
+        </attvalues>
+      </node>
+      <node id="b">
+        <spells>
+          <spell timestamp="2.0"/>
+        </spells>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="a" target="b" timestamp="2.0"/>
+    </edges>
+  </graph>
+</gexf>
